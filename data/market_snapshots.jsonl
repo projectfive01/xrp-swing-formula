@@ -6,3 +6,4 @@
 {"ts_utc": "2026-11-29T11:14:21Z", "sol_usdt": 69.50, "sol_24h_pct": -2.2, "xrp_usdt": 0.9200, "xrp_24h_pct": -2.0, "source": "aggregator_approx_binance"}
 {"ts_utc": "2026-11-30T00:18:49Z", "sol_usdt": 72.31, "sol_24h_pct": 2.524, "xrp_usdt": 0.9382, "xrp_24h_pct": -0.202, "source": "binance_api"}
 {"ts_utc": "2026-11-30T20:18:53Z", "sol_usdt": 70.36, "sol_24h_pct": -2.643, "xrp_usdt": 0.9256, "xrp_24h_pct": -2.435, "source": "binance_api"}
+{"ts_utc": "2026-11-30T23:15:00Z", "sol_usdt": 71.45, "sol_24h_pct": 0.818, "xrp_usdt": 0.9425, "xrp_24h_pct": 1.892, "source": "binance_api"}
