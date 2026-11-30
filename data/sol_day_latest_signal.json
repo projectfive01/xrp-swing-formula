@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-11-30T14:25:00Z",
+  "ts_utc": "2026-11-30T15:30:05Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.346,
+  "atr_14": 0.393,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live Vision API SOLUSDT ~70.74. 15m ATR(14)≈0.346; 0.6×ATR≈0.207. Recent structure: decline from ~72.13 to 70.36 low, bounce to ~70.76. No clear Structure Bias + ChoCh in same direction with first FVG ≥0.6×ATR that has realistic fill available at current price. Mixed/ranging-down action. WAIT."
+  "notes": "Live Coinbase SOL-USD ~70.47. 15m ATR(14)≈0.393; 0.6×ATR≈0.236. Recent structure choppy/ranging lower after bounce from ~70.27. Some small FVGs exist (largest recent bear ~0.33) but no clear aligned Structure Bias + ChoCh with first qualifying FVG that has realistic pending fill at current price. Action WAIT."
 }
