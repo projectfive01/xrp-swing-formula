@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-01T18:10:00Z",
+  "ts_utc": "2026-12-01T19:12:22Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.42,
+  "atr_14": 0.323,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance SOLUSDT ~73.12-73.28. 15m ATR(14)≈0.42; 0.6×ATR≈0.25. Choppy consolidation after 74.25 high, pullback to 72.88, now recovering. No clear Structure Bias + ChoCh with first FVG ≥ 0.6×ATR that has realistic fill available. Prior FVGs filled or passed. Action WAIT."
+  "notes": "Live Binance.US SOLUSDT ~73.92. 15m ATR(14)≈0.323; 0.6×ATR≈0.194. Choppy consolidation/recovery after 74.25 high, pullback to ~72.93, now bouncing. Bullish FVG ~73.18-73.75 (size 0.57) exists but no clear Structure Bias + ChoCh in same direction with realistic fill available (price currently above zone, no retrace into FVG yet). No qualifying short setup. Action WAIT."
 }
