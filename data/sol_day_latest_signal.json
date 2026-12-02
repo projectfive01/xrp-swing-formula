@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-02T14:17:00Z",
+  "ts_utc": "2026-12-02T15:15:00Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.283,
+  "atr_14": 0.334,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live OKX SOLUSDT ~72.08. 15m ATR(14)\u22480.283; 0.6\u00d7ATR\u22480.170. Choppy range after ~73.76 high / ~71.80 low. No clear Structure Bias + ChoCh in the same direction. Small recent FVGs exist but do not qualify after a decisive ChoCh. Action WAIT."
+  "notes": "Live OKX SOLUSDT ~71.91. 15m ATR(14)≈0.334; 0.6×ATR≈0.200. Choppy range after ~73.76 high / ~71.80 low. Possible bearish ChoCh on break of 72.24 but no clean Structure Bias + first qualifying FVG after ChoCh with price currently at a realistic fill level (recent BEAR FVG 72.13-72.36 left below). Action WAIT."
 }
