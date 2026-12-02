@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-01T21:12:56Z",
+  "ts_utc": "2026-12-02T14:17:00Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.290,
+  "atr_14": 0.283,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance.US SOLUSDT ~73.33. 15m ATR(14)≈0.290; 0.6×ATR≈0.174. Continued choppy range after ~74.23 high / ~72.64 low, recent highs ~73.98 then pullback. Bullish FVG ~73.18-73.75 (size 0.57) exists and price is currently inside it, but no clear Structure Bias + ChoCh in the same direction (no decisive HH/HL or LH/LL break establishing bias). No qualifying setup. Action WAIT."
+  "notes": "Live OKX SOLUSDT ~72.08. 15m ATR(14)\u22480.283; 0.6\u00d7ATR\u22480.170. Choppy range after ~73.76 high / ~71.80 low. No clear Structure Bias + ChoCh in the same direction. Small recent FVGs exist but do not qualify after a decisive ChoCh. Action WAIT."
 }
