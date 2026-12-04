@@ -1,19 +1,15 @@
 {
-  "status": "READY",
-  "ts_utc": "2026-12-04T14:33:44Z",
+  "status": "WAIT",
+  "ts_utc": "2026-12-04T16:10:48Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
-  "direction": "long",
-  "entry_zone": {
-    "low": 64.67,
-    "high": 65.34,
-    "mid": 65.00
-  },
-  "stop": 64.52,
-  "target_3r": 66.46,
-  "target_4r": 66.94,
-  "atr_14": 0.63,
-  "risk_usd_quarter_kelly": 45,
+  "direction": null,
+  "entry_zone": null,
+  "stop": null,
+  "target_3r": null,
+  "target_4r": null,
+  "atr_14": 0.675,
+  "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance.US SOLUSDT ~65.84. 15m ATR(14)≈0.63; 0.6×ATR≈0.38. Bullish Structure Bias + ChoCh after major low 62.34 on Dec 3. First FVG after ChoCh: 64.67-65.34 (size 0.67 ≥ 0.38). Price has retraced into the FVG (recent low 65.33) — realistic limit-fillable level. Structural stop below FVG + buffer at 64.52. 1R ~0.48 from mid. READY long."
+  "notes": "Live Coinbase SOL-USD ~64.35. 15m ATR(14)≈0.68; 0.6×ATR≈0.41. Bearish Structure Bias continues (LH/LL sequence from ~68 area). No qualifying same-direction ChoCh + first FVG ≥0.6×ATR with realistic fill. Previous long setup from 64.67-65.34 invalidated as price broke below stop zone. WAIT."
 }
