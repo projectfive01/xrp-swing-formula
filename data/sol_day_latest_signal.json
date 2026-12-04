@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-04T20:11:00Z",
+  "ts_utc": "2026-12-04T21:08:00Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.72,
+  "atr_14": 0.86,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance SOLUSDT ~61.85-62.98. 15m ATR(14)\u22480.72; 0.6\u00d7ATR\u22480.43. Bearish Structure Bias continues (LH/LL sequence from ~67-68 area down through 64/63 to ~61.8). No fresh same-direction ChoCh + first FVG \u22650.6\u00d7ATR with realistic fill. Previous long setup (FVG 64.67-65.34) invalidated by continued downside. Price making new lows — no pullback into qualifying FVG. WAIT."
+  "notes": "Live Binance.US SOLUSDT ~62.05-62.11. 15m ATR(14)\u22480.86; 0.6\u00d7ATR\u22480.52. Bearish Structure Bias continues (LH/LL sequence from ~68-70 area down to new low 60.46). No clear same-direction ChoCh + first FVG \u22650.6\u00d7ATR with realistic fill. Recent FVGs too small (largest ~0.42 on 15m). Bounce from 60.46 has not produced qualifying bullish ChoCh (price remains well below prior swing highs ~64+). Previous long setup invalidated. WAIT."
 }
