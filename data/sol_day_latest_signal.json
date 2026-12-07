@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-07T17:10:00Z",
+  "ts_utc": "2026-12-07T18:06:52Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.60,
+  "atr_14": 0.556,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live OKX SOLUSDT ~60.27. 15m ATR(14)=0.60; 0.6\u00d7ATR=0.36. Recent bearish FVG 60.50-60.87 (size 0.37 \u2265 0.36) after pullback from 62.23 high, but price currently ~60.27 below the zone \u2014 no realistic fill/retrace into FVG yet. No clear qualifying Structure Bias + ChoCh with filled first FVG. WAIT."
+  "notes": "Live Binance.US SOLUSDT ~60.25. 15m ATR(14)=0.556; 0.6×ATR=0.333. Bearish Structure Bias (LH/LL from ~62.5). Recent bearish FVG 60.51-60.90 (size 0.39 ≥ 0.333) after downside move, but price currently ~60.25 below the zone — no realistic retrace/fill into FVG yet. Hard requirements not fully met with available fill. WAIT."
 }
