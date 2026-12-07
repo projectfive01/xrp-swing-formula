@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-07T16:10:52Z",
+  "ts_utc": "2026-12-07T17:10:00Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.54,
+  "atr_14": 0.60,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live OKX SOLUSDT ~61.15. 15m ATR(14)=0.54; 0.6×ATR=0.32. Prior bullish structure to 62.97 then bearish ChoCh breaking HL ~61.84, extension to 60.11. No first FVG after that ChoCh ≥ 0.6×ATR (gaps ≤ 0.02). Bounce to 62.23 then pullback; no new qualifying Structure Bias + ChoCh + FVG with realistic fill. WAIT."
+  "notes": "Live OKX SOLUSDT ~60.27. 15m ATR(14)=0.60; 0.6\u00d7ATR=0.36. Recent bearish FVG 60.50-60.87 (size 0.37 \u2265 0.36) after pullback from 62.23 high, but price currently ~60.27 below the zone \u2014 no realistic fill/retrace into FVG yet. No clear qualifying Structure Bias + ChoCh with filled first FVG. WAIT."
 }
