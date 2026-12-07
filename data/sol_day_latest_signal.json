@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-07T14:16:00Z",
+  "ts_utc": "2026-12-07T15:17:27Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.39,
+  "atr_14": 0.48,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live OKX/Coinbase SOLUSDT ~61.04. 15m ATR(14)\u22480.39; 0.6\u00d7ATR\u22480.23. Bullish structure (HH/HL to 62.97) then bearish ChoCh via break of prior HL ~61.84 down to 60.80. No first FVG after that ChoCh \u22650.6\u00d7ATR (recent gaps <0.05). No realistic fill setup. WAIT."
+  "notes": "Live OKX SOLUSDT ~61.24. 15m ATR(14)=0.48; 0.6×ATR=0.29. Bullish structure (HH/HL to 62.97) then bearish ChoCh via break of prior HL ~61.84, extension to 60.11. No first FVG after that ChoCh ≥0.6×ATR (recent gaps ≤0.05). Bounce in progress but no qualifying setup or realistic fill. WAIT."
 }
