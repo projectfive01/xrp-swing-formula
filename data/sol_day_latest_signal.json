@@ -1,6 +1,6 @@
 {
   "status": "READY",
-  "ts_utc": "2026-12-08T19:08:00Z",
+  "ts_utc": "2026-12-08T20:07:40Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": "long",
@@ -8,8 +8,8 @@
   "stop": 59.95,
   "target_3r": 61.81,
   "target_4r": 62.28,
-  "atr_14": 0.454,
+  "atr_14": 0.46,
   "risk_usd_quarter_kelly": 45,
   "equity_unit_usd": 1000,
-  "notes": "Live vision/Binance.US SOLUSDT ~60.53. 15m ATR(14)=0.454; 0.6×ATR=0.272. Bullish Structure Bias + ChoCh via recovery from 58.58-58.82 lows breaking prior highs to 61.16. First FVG after ChoCh: bullish 60.16-60.67 (size 0.51 ≥ 0.272). Price currently inside FVG (60.53) — realistic fill available. Structural stop below FVG + buffer at 59.95. 1R ~0.465 from mid. READY long."
+  "notes": "Live Binance.US SOLUSDT ~60.52. 15m ATR(14)≈0.46; 0.6×ATR≈0.276. Bullish Structure Bias + ChoCh via recovery from 58.58-58.82 lows breaking prior highs to 61.16. First FVG after ChoCh: bullish 60.16-60.67 (size 0.51 ≥ 0.276). Price currently inside FVG (~60.52) — realistic fill available. Structural stop below FVG + buffer at 59.95. 1R ~0.465 from mid. READY long."
 }
