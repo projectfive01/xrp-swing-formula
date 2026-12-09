@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-09T20:09:58Z",
+  "ts_utc": "2026-12-09T21:07:23Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.48,
+  "atr_14": 0.56,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance SOLUSDT 61.54. 15m ATR(14)≈0.48; 0.6×ATR≈0.29. Prior long invalidated (broke 61.75). Sharp drop to 61.09 created potential bearish ChoCh, but no confirmed first post-ChoCh FVG ≥0.6ATR with realistic fill available. Price recovered into 61.5-62 area. WAIT."
+  "notes": "Live Binance.US SOLUSDT ~62.05. 15m ATR(14)≈0.56; 0.6×ATR≈0.337. Prior long invalidated. Sharp drop created large bearish FVG (~61.38-62.18, size 0.80 ≥ 0.6ATR) after potential bearish ChoCh, but price has recovered fully into/through the zone from 60.55 low; no clear ongoing Structure Bias + ChoCh same direction with unfilled/fillable first qualifying FVG. Recent bullish FVG size 0.31 < threshold. WAIT."
 }
