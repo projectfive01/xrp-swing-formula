@@ -1,15 +1,19 @@
 {
-  "status": "WAIT",
-  "ts_utc": "2026-12-11T20:07:20Z",
+  "status": "READY",
+  "ts_utc": "2026-12-11T21:08:40Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
-  "direction": null,
-  "entry_zone": null,
-  "stop": null,
-  "target_3r": null,
-  "target_4r": null,
-  "atr_14": 0.305,
-  "risk_usd_quarter_kelly": null,
+  "direction": "short",
+  "entry_zone": {
+    "low": 56.30,
+    "high": 56.52,
+    "mid": 56.41
+  },
+  "stop": 56.65,
+  "target_3r": 55.69,
+  "target_4r": 55.45,
+  "atr_14": 0.265,
+  "risk_usd_quarter_kelly": 45.0,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance.US SOLUSDT ~56.05. 15m ATR(14)\u22480.305; 0.6\u00d7ATR\u22480.183. Bearish Structure Bias (descending LH/LL from ~62.5). Recent bear FVG 56.30-56.52 (size 0.22) after bounce high, but price at 56.05 below FVG with no retrace into zone. No post-ChoCh qualifying FVG with realistic fill available. WAIT."
+  "notes": "Live Binance.US SOLUSDT ~56.35. 15m ATR(14)≈0.265; 0.6×ATR≈0.159. Bearish Structure Bias (LH/LL). ChoCh confirmed lower. First post-ChoCh FVG 56.30-56.52 (size 0.22 ≥ 0.6ATR). Price currently inside FVG. Realistic fill available. READY short."
 }
