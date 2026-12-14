@@ -1,19 +1,15 @@
 {
-  "status": "READY",
-  "ts_utc": "2026-12-11T21:08:40Z",
+  "status": "WAIT",
+  "ts_utc": "2026-12-14T14:17:34Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
-  "direction": "short",
-  "entry_zone": {
-    "low": 56.30,
-    "high": 56.52,
-    "mid": 56.41
-  },
-  "stop": 56.65,
-  "target_3r": 55.69,
-  "target_4r": 55.45,
-  "atr_14": 0.265,
-  "risk_usd_quarter_kelly": 45.0,
+  "direction": null,
+  "entry_zone": null,
+  "stop": null,
+  "target_3r": null,
+  "target_4r": null,
+  "atr_14": 0.23,
+  "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance.US SOLUSDT ~56.35. 15m ATR(14)≈0.265; 0.6×ATR≈0.159. Bearish Structure Bias (LH/LL). ChoCh confirmed lower. First post-ChoCh FVG 56.30-56.52 (size 0.22 ≥ 0.6ATR). Price currently inside FVG. Realistic fill available. READY short."
+  "notes": "Live OKX SOL-USDT ~57.69. 15m ATR(14)≈0.23; 0.6×ATR≈0.14. Potential bullish ChoCh after low ~56.96, qualifying FVG ~57.27-57.45 (size 0.18 ≥ 0.6ATR) present but price has not retraced into the FVG (current above zone). No realistic fill available. Hard requirements not fully met for entry. WAIT."
 }
