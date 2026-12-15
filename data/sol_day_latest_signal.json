@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-15T14:17:18Z",
+  "ts_utc": "2026-12-15T15:20:49Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.281,
+  "atr_14": 0.367,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance.US SOLUSDT ~56.04. 15m ATR(14)≈0.281; 0.6×ATR≈0.169. Bullish recovery from 54.66 low with ChoCh higher to 56.68, but post-ChoCh bullish FVG 56.04-56.38 (size 0.34) already fully mitigated on pullback to 55.83. No unfilled qualifying FVG with current realistic limit-fill available. Mixed short-term structure. WAIT."
+  "notes": "Live Binance.US SOLUSDT ~55.16. 15m ATR(14)≈0.367; 0.6×ATR≈0.220. Recent higher high to 56.68 then sharp ChoCh breakdown to 54.86. Large post-drop bearish FVG 55.09-55.72 (size 0.63) already fully mitigated. No unfilled qualifying first FVG after confirmed directional ChoCh with realistic current limit-fill available. WAIT."
 }
