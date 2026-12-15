@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-15T17:08:00Z",
+  "ts_utc": "2026-12-15T18:07:29Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.411,
+  "atr_14": 0.426,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance.Vision SOLUSDT ~55.46. 15m ATR(14)≈0.411; 0.6×ATR≈0.247. Post-HH 56.70 sharp drop to 54.79 (bearish ChoCh). No qualifying first post-ChoCh FVG ≥0.6ATR with realistic fill available (price not inside/at edge of unmitigated qualifying gap). Structure mixed after bounce. WAIT."
+  "notes": "Live ~56.26 (Binance.US/CoinGecko). 15m ATR(14)≈0.426; 0.6×ATR≈0.255. Bearish ChoCh after HH ~56.68 drop to 54.79. First post-ChoCh bearish FVG 55.46-55.72 (size 0.26 ≥ 0.6ATR) unfilled; price currently 56.29 above zone, no realistic fill. No opposing bullish ChoCh. WAIT."
 }
