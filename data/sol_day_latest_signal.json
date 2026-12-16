@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-16T20:07:00Z",
+  "ts_utc": "2026-12-16T21:08:13Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.348,
+  "atr_14": 0.338,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live ~53.81 (OKX SOL-USDT). 15m ATR(14)≈0.348; 0.6×ATR≈0.209. Ongoing bearish structure (LH/LL to 52.97 low). Bounce to 54.20 created bullish FVG 53.55-53.88 (size 0.33 ≥ 0.6ATR) and price is now inside the zone (fill available), but no confirmed Structure Bias + ChoCh in the same direction. No valid short setup either. WAIT."
+  "notes": "Live ~53.89 (Binance.vision SOLUSDT 15m). 15m ATR(14)≈0.338; 0.6×ATR≈0.203. Ongoing bearish structure (LH/LL to 52.97 low). Bounce to 54.20 created bullish FVG 53.55-53.88 (size 0.33 ≥ 0.6ATR) but no confirmed Structure Bias + ChoCh in the same direction. Price currently just above FVG. No valid short setup either. WAIT."
 }
