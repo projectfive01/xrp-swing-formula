@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-16T18:07:51Z",
+  "ts_utc": "2026-12-16T19:08:30Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.41,
+  "atr_14": 0.363,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live ~53.13-53.65 (TradingView/Coinbase). 15m ATR(14)≈0.41; 0.6×ATR≈0.246. Ongoing bearish structure (LH/LL from ~56.5 highs). No clear Structure Bias + ChoCh same direction with first post-ChoCh FVG ≥0.6ATR and realistic fill available. Undersized gaps or no fill. WAIT."
+  "notes": "Live ~54.06 (Binance vision). 15m ATR(14)≈0.363; 0.6×ATR≈0.218. Ongoing bearish structure (LH/LL from ~56.5 to 52.97 low). Recent bounce formed bullish FVG 53.55-53.93 (size 0.38 ≥ 0.6ATR) but no clear Structure Bias + ChoCh same direction confirmed, and no realistic fill yet (price above zone, no retrace into FVG). Undersized prior gaps. WAIT."
 }
