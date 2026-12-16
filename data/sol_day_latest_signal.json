@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-16T17:10:28Z",
+  "ts_utc": "2026-12-16T18:07:51Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.405,
+  "atr_14": 0.41,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live OKX SOL-USDT ~53.76 (15m close). 15m ATR(14)≈0.405; 0.6×ATR≈0.243. Bearish structure (LH/LL ongoing from ~56.7). No clear Structure Bias + ChoCh in same direction with qualifying first post-ChoCh FVG ≥0.6ATR and realistic fill available. Detected FVGs undersized (0.02-0.10). WAIT."
+  "notes": "Live ~53.13-53.65 (TradingView/Coinbase). 15m ATR(14)≈0.41; 0.6×ATR≈0.246. Ongoing bearish structure (LH/LL from ~56.5 highs). No clear Structure Bias + ChoCh same direction with first post-ChoCh FVG ≥0.6ATR and realistic fill available. Undersized gaps or no fill. WAIT."
 }
