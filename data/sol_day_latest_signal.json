@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-17T14:17:00Z",
+  "ts_utc": "2026-12-17T15:17:00Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.210,
+  "atr_14": 0.32,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live ~56.92 (Binance.vision SOLUSDT 15m). 15m ATR(14)\u22480.210; 0.6\u00d7ATR\u22480.126. Recent bullish structure (higher highs/lows from 52.97 low, highs to 57.29). No confirmed fresh Structure Bias + ChoCh with a first post-ChoCh FVG \u22650.6ATR that has realistic fill available near current price. Prior FVGs (e.g. 54.69-55.02) far below. No valid short setup. WAIT."
+  "notes": "Live ~57.55 (Binance SOLUSDT). 15m ATR(14)\u22480.32; 0.6\u00d7ATR\u22480.19. Bullish structure bias (recovery from 52.97 low, higher highs to 58.06). Recent impulse (14:45 candle) produced first post-move FVG 56.86-57.46 (size 0.60 \u2265 0.6ATR). Price currently ~57.55 above FVG high; no retrace into zone yet. No realistic fill available. No short setup. WAIT."
 }
