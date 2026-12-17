@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-17T20:06:00Z",
+  "ts_utc": "2026-12-17T21:07:31Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.289,
+  "atr_14": 0.280,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live ~57.75 (data-api.binance.vision). 15m ATR(14)≈0.289; 0.6×ATR≈0.173. Bullish structure bias (HH to 58.65 after swing low ~56.57). First post-ChoCh FVG 56.86-57.46 (size 0.60 ≥ 0.6ATR). Later FVG 57.81-58.13 (size 0.32). Price currently ~57.75 still well above first FVG high (57.46); no realistic fill on preferred first FVG. No new ChoCh. No short setup. WAIT."
+  "notes": "Live ~58.14 (data-api.binance.vision). 15m ATR(14)≈0.280; 0.6×ATR≈0.168. Bullish structure bias (HH to 58.65 after swing low ~56.57). First post-ChoCh FVG 56.86-57.46 (size 0.60 ≥ 0.6ATR). Later FVG 57.81-58.13 (size 0.32). Price currently ~58.14 still well above first FVG high (57.46); no realistic fill on preferred first FVG. No new ChoCh. No short setup. WAIT."
 }
