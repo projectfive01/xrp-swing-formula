@@ -1,15 +1,19 @@
 {
-  "status": "WAIT",
-  "ts_utc": "2026-12-18T14:15:12Z",
+  "status": "READY",
+  "ts_utc": "2026-12-18T15:11:29Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
-  "direction": null,
-  "entry_zone": null,
-  "stop": null,
-  "target_3r": null,
-  "target_4r": null,
-  "atr_14": 0.211,
-  "risk_usd_quarter_kelly": null,
+  "direction": "long",
+  "entry_zone": {
+    "low": 55.16,
+    "high": 55.37,
+    "mid": 55.265
+  },
+  "stop": 54.60,
+  "target_3r": 57.26,
+  "target_4r": 57.93,
+  "atr_14": 0.342,
+  "risk_usd_quarter_kelly": 45.0,
   "equity_unit_usd": 1000,
-  "notes": "Live ~54.81 (data-api.binance.vision). 15m ATR(14)≈0.211; 0.6×ATR≈0.127. Bearish structure after high 58.65 (Dec 17) with ChoCh lower (broke prior swing ~56.57). Large post-ChoCh bearish FVGs (e.g. 56.13-56.58 size 0.45, 55.51-55.88 size 0.37) ≥ 0.6ATR but price has broken well below them (~54.81); no realistic fill remaining. No fresh ChoCh + qualifying first FVG with fill available. Small recent imbalances insufficient. WAIT."
+  "notes": "Live ~55.54 (data-api.binance.vision). 15m ATR(14)≈0.342; 0.6×ATR≈0.205. Bearish structure broken by bullish ChoCh after low 54.66 with break above ~55.54. First post-ChoCh bullish FVG 55.16-55.37 (size 0.21 ≥ 0.6ATR). Price currently above FVG; realistic limit fill available on retrace. READY long."
 }
