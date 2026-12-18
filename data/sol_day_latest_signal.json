@@ -1,6 +1,6 @@
 {
   "status": "READY",
-  "ts_utc": "2026-12-18T17:11:04Z",
+  "ts_utc": "2026-12-18T18:07:20Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": "long",
@@ -8,8 +8,8 @@
   "stop": 56.20,
   "target_3r": 57.46,
   "target_4r": 57.77,
-  "atr_14": 0.528,
+  "atr_14": 0.501,
   "risk_usd_quarter_kelly": 45.0,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance SOLUSDT ~56.78. 15m ATR(14)\u22480.528; 0.6\u00d7ATR\u22480.317. Bullish Structure Bias + ChoCh after swing low ~54.66 with break higher. Qualifying first post-ChoCh FVG 56.35-56.68 (size 0.33 \u2265 0.6ATR). Price has touched FVG high (recent low 56.68); realistic limit fill available. READY long."
+  "notes": "Live Binance SOLUSDT 57.55. 15m ATR(14)\u22480.501; 0.6\u00d7ATR\u22480.301. Bullish Structure Bias + ChoCh after swing low ~54.66. Qualifying first post-ChoCh FVG 56.35-56.68 (size 0.33 \u2265 0.6ATR). Price previously touched FVG high (low 56.68); realistic limit fill on retrace available. READY long."
 }
