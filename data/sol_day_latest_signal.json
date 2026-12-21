@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-21T19:08:14Z",
+  "ts_utc": "2026-12-21T20:07:53Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.223,
+  "atr_14": 0.232,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live ~57.35 (MEXC/Binance proxy). 15m ATR(14)≈0.223; 0.6×ATR≈0.134. Bearish Structure Bias (LH/LL from ~59.5-60.0 area, recent LL ~57.15). Bearish ChoCh confirmed. First post-ChoCh bearish FVG ~58.47-58.80 (size 0.33 ≥ 0.6ATR) remains unfilled — price has not retraced into it. No realistic fill available. WAIT."
+  "notes": "Live ~57.22 (Binance.US). 15m ATR(14)≈0.232; 0.6×ATR≈0.139. Bearish Structure Bias (LH/LL). Bearish ChoCh confirmed earlier. First post-ChoCh bearish FVG ~58.47-58.80 (size 0.33 ≥ 0.6ATR) remains unfilled — price has not retraced into it. No realistic fill available. WAIT."
 }
