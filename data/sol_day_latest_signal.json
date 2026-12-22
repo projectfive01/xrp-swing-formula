@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-22T17:11:42Z",
+  "ts_utc": "2026-12-22T18:07:10Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.296,
+  "atr_14": 0.295,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live ~57.28 (MEXC/Binance proxy). 15m ATR(14)≈0.296; 0.6×ATR≈0.177. Structure mixed/ranging (recent range ~56.7–57.95); no clear same-direction Structure Bias + ChoCh with first qualifying FVG (≥0.6ATR) and realistic fill available. Hard requirements not met. WAIT."
+  "notes": "Live Binance.US SOLUSDT ~57.08. 15m ATR(14)≈0.295; 0.6×ATR≈0.177. Structure mixed/ranging (recent range ~56.83–57.80); no clear same-direction Structure Bias + ChoCh with first qualifying FVG (≥0.6ATR) and realistic fill available. Hard requirements not met. WAIT."
 }
