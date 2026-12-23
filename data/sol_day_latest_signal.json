@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-23T18:07:25Z",
+  "ts_utc": "2026-12-23T19:08:13Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.299,
+  "atr_14": 0.30,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live data-api.binance.vision SOLUSDT ~59.05. 15m ATR(14)≈0.299; 0.6×ATR≈0.180. Prior READY long FVG 58.22-58.81 / stop 58.10 was breached (low ~57.95). No fresh Structure Bias + ChoCh with qualifying first post-ChoCh FVG ≥0.6ATR and realistic fill available. Recent price action is recovery/ranging after the breach. Action WAIT."
+  "notes": "Live Binance SOLUSDT ~59.13. 15m ATR(14)\u22480.30; 0.6\u00d7ATR\u22480.18. Prior READY long FVG 58.22-58.81 / stop 58.10 breached earlier (lows ~57.95-58.3). No fresh Structure Bias + ChoCh with qualifying first post-ChoCh FVG \u22650.6ATR and realistic fill available. Price consolidating after recovery from the dip. Action WAIT."
 }
