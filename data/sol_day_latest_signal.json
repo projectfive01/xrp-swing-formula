@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-24T14:18:24Z",
+  "ts_utc": "2026-12-24T15:13:55Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.24,
+  "atr_14": 0.367,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live ~60.60 (Bybit/Binance spot equivalent). 15m ATR(14)≈0.24; 0.6×ATR≈0.14. Price consolidating 60.3-60.9 after earlier rally to ~62 and dip to ~58. No clear fresh Structure Bias + ChoCh with qualifying first post-ChoCh FVG ≥0.6ATR and realistic fill available. Prior setups invalidated. Action WAIT."
+  "notes": "Live data-api.binance.vision SOLUSDT ~62.10. 15m ATR(14)≈0.367; 0.6×ATR≈0.220. Price spiked bullish from ~60.4-60.5 range high to 62.13 on last 15m candles (break above recent 60.9 area). Potential bullish ChoCh. Detected bullish FVG ~60.53-61.05 (size 0.52 ≥ 0.6ATR) from the break candles. However, current price ~62.10 is well above the FVG; no retrace into the zone yet. No realistic fill available at present. Prior range structure mixed/neutral. Action WAIT."
 }
