@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-24T19:07:25Z",
+  "ts_utc": "2026-12-24T20:10:00Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.386,
+  "atr_14": 0.352,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance.US SOLUSDT ~60.03. 15m ATR(14)≈0.386; 0.6×ATR≈0.232. Prior bullish FVG 60.51-61.06 has been fully filled and price has broken below prior structural stop (~60.20). Recent bearish FVG 60.24-60.49 (size 0.25) exists but price is already below the zone with no active retrace fill available. No clear Structure Bias + ChoCh + first qualifying FVG with realistic fill. WAIT."
+  "notes": "Live data-api.binance.vision / Binance.US SOLUSDT ~59.83. 15m ATR(14)≈0.352; 0.6×ATR≈0.211. Spike to 62.25 followed by steady selloff (LH/LL). Bearish FVG 60.26-60.48 (size 0.22) exists post-move but price is already below the zone (~59.83) with no active retrace fill available. No clear Structure Bias + ChoCh + first qualifying FVG with realistic fill right now. WAIT."
 }
