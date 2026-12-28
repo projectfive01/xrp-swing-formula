@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-28T16:28:00Z",
+  "ts_utc": "2026-12-28T17:15:45Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.315,
+  "atr_14": 0.30,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live data-api.binance.vision SOLUSDT ~58.64. 15m ATR(14)≈0.315; 0.6×ATR≈0.189. Price ranging ~58.5-59.4 after prior bearish impulse. Old large bear FVG 58.45-58.90 remains in play but price has been oscillating inside it (already considered filled previously). No clear new Structure Bias + ChoCh with a first post-ChoCh FVG ≥0.6×ATR that has a fresh realistic fill. Choppy consolidation, no valid setup. WAIT."
+  "notes": "Live ~59.19 (Binance page) / ~59.04 (Coinbase). 15m ATR(14)≈0.30; 0.6×ATR≈0.18. Price ranging 58.43-59.38 after prior decline from 61.3. No clear Structure Bias + ChoCh in same direction with a first post-ChoCh FVG ≥0.6×ATR that has a fresh realistic fill available. Choppy consolidation continues. WAIT."
 }
