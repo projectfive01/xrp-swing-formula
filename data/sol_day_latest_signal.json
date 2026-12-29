@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-29T15:11:00Z",
+  "ts_utc": "2026-12-29T16:10:00Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.210,
+  "atr_14": 0.259,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live ~59.52 (Binance.US). 15m ATR(14)≈0.210; 0.6×ATR≈0.126. Price consolidating 59.33-60.05 after earlier decline from 60.4. No clear Structure Bias + ChoCh same direction with first post-ChoCh FVG ≥0.6×ATR and realistic fill available. Choppy range. WAIT."
+  "notes": "Live ~59.41 (Binance.US / data-api.binance.vision). 15m ATR(14)≈0.259; 0.6×ATR≈0.155. Price consolidating 59.33-60.05 range. No clear Structure Bias + ChoCh same direction with first post-ChoCh FVG ≥0.6×ATR and realistic fill available. Small FVGs present but sub-threshold or no matching structure. Choppy. WAIT."
 }
