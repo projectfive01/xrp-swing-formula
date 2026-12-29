@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-29T17:10:10Z",
+  "ts_utc": "2026-12-29T18:08:00Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.324,
+  "atr_14": 0.331,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live ~59.48-59.52 (data-api.binance.vision / Binance.US). 15m ATR(14)≈0.324; 0.6×ATR≈0.194. Price consolidating tightly in 59.15-60.05 range. No clear Structure Bias + ChoCh in same direction. Existing FVGs are small (max recent ~0.14 < 0.194). No qualifying first post-ChoCh FVG ≥0.6×ATR with realistic fill. Choppy consolidation. WAIT."
+  "notes": "Live OKX SOL-USDT ~59.01 (18:00 UTC 15m). 15m ATR(14)≈0.331; 0.6×ATR≈0.198. Price in tight consolidation 58.86-60.06. No clear Structure Bias + ChoCh in same direction. All recent FVGs small (largest ~0.18 < 0.198). No qualifying first post-ChoCh FVG ≥0.6×ATR with realistic fill. WAIT."
 }
