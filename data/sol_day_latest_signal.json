@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-30T18:08:58Z",
+  "ts_utc": "2026-12-30T19:06:00Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.297,
+  "atr_14": 0.292,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance SOLUSDT ~58.86. 15m ATR(14)≈0.297; 0.6×ATR≈0.178. Price declining sharply from high ~60.92 toward 58.7-58.9. Bearish ChoCh appears present after the rally, with a large recent bearish FVG (~58.89-59.15, size 0.26 ≥ 0.6ATR). However, price has already passed through/below the FVG zone with no current retrace into it for a realistic limit fill. No open qualifying setup with fill available. WAIT."
+  "notes": "Live data-api.binance.vision SOLUSDT ~58.71. 15m ATR(14)\u22480.292; 0.6\u00d7ATR\u22480.175. Price declining from high ~60.89. Bearish ChoCh after the rally, with large recent bearish FVG (~58.89-59.15, size 0.26 \u2265 0.6ATR). However, price has already passed through/below the FVG zone (current ~58.71 < 58.89) with no current retrace into it for a realistic limit fill. No open qualifying setup with fill available. WAIT."
 }
