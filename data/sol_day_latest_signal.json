@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2026-12-30T21:06:00Z",
+  "ts_utc": "2026-12-31T14:12:00Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.242,
+  "atr_14": 0.357,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live SOLUSDT ~58.81. 15m ATR(14)≈0.242; 0.6×ATR≈0.145. Bearish structure (LH/LL from ~60.9). Qualifying bearish FVGs (e.g. 17:45 size 0.26) have been traversed; no active ChoCh + first FVG ≥0.6ATR with realistic fill available at current price. WAIT."
+  "notes": "Live SOLUSDT ~62.74. 15m ATR(14)≈0.357; 0.6×ATR≈0.214. Bullish Structure Bias + ChoCh after swing low ~60.33 with impulse break higher. Qualifying first post-ChoCh bullish FVG ~61.68-62.16 (size 0.48 ≥ 0.6ATR). Price currently extended above FVG (no retrace into zone yet; lows since formation ≥62.16). No realistic fill available at current price. WAIT for pullback into FVG."
 }
