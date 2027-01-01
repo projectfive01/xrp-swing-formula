@@ -1,6 +1,6 @@
 {
   "status": "WAIT",
-  "ts_utc": "2027-01-01T19:07:19Z",
+  "ts_utc": "2027-01-01T20:08:00Z",
   "symbol": "SOLUSDT",
   "formula_version": "v3",
   "direction": null,
@@ -8,8 +8,8 @@
   "stop": null,
   "target_3r": null,
   "target_4r": null,
-  "atr_14": 0.230,
+  "atr_14": 0.183,
   "risk_usd_quarter_kelly": null,
   "equity_unit_usd": 1000,
-  "notes": "Live Binance.US SOLUSDT ~60.67. 15m ATR(14)≈0.230; 0.6×ATR≈0.138. Recent structure: choppy range after low ~60.05, spike to 61.31, now pulling back. No clean Structure Bias + ChoCh in the same direction. Qualifying FVGs exist (e.g. bullish 60.76-61.10 size 0.34) but lack confirmed matching ChoCh + structure alignment as the first post-ChoCh FVG. Hard requirements not met. WAIT."
+  "notes": "Live Binance SOLUSDT ~60.83. 15m ATR(14)≈0.183; 0.6×ATR≈0.11. Structure remains mixed/choppy after spike to ~61.31 and pullback. No clean Structure Bias + ChoCh in the same direction with a qualifying first post-ChoCh FVG ≥0.6×ATR that has a realistic fill. Hard requirements not met. WAIT."
 }
